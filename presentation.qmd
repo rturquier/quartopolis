@@ -1,0 +1,81 @@
+---
+bibliography: bibliography.bib
+date: last-modified  # https://quarto.org/docs/reference/dates.html
+date-format: "D MMMM YYYY"
+format:
+  revealjs:  # https://quarto.org/docs/reference/formats/presentations/revealjs.html
+    theme: quartopolis.scss
+    slide-number: c
+    incremental: true
+    preview-links: auto
+    slide-tone: false
+    embed-resources: true
+    self-contained: true
+    self-contained-math: true
+    html-math-method: mathjax
+    progress: false
+    history: false
+    menu:
+      openButton: false
+from: markdown+lists_without_preceding_blankline
+---
+
+# The Quartopolis theme {visibility="uncounted"}
+
+The imaginary Github seminar  
+{{< meta date >}}
+
+<hr/>
+
+:::::: {.columns}
+::: {.column}
+Author One  
+[Affilition One]{.affiliation}
+:::
+::: {.column}
+[Author Two]{.underline}  
+[Affiliation Two]{.affiliation}
+:::
+::::::
+
+
+# Section slide {visibility="uncounted"}
+
+## Text slide
+
+Here's a few things you can do:
+- Section slides are created with a level-1 heading.
+- Other slides are created with a level-2 heading.
+- …or with a horizontal rule (`---`).
+- Use the `.underline` class to [underline]{.underline} text.
+- Use `[]{.arrow-marker}` for an arrow bullet. []{.arrow-marker}
+
+::: aside
+▸ @example2026
+:::
+
+
+## Image slide  
+
+![Image caption](images/placeholder.svg)
+
+Images are centered and scaled automatically by default.
+
+
+## Stacked images
+
+::: {.r-stack}
+![](images/stacked-1.svg)
+
+![](images/stacked-2.svg){.fragment}
+:::
+
+::: aside
+▸ @example2026
+:::
+
+
+## References
+
+::: {#refs}
+:::
