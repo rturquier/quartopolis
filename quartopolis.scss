@@ -41,7 +41,7 @@ li:has(.arrow-marker)::marker {
     margin: 0 auto;
 }
 
-.reveal p:has(~ ol), .reveal p:has(~ ol) {
+.reveal p:has(~ ol), .reveal p:has(~ ul) {
     margin-bottom: 0em;
 }
 
