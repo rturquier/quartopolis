@@ -33,7 +33,7 @@ Author One
 [Affilition One]{.affiliation}
 :::
 ::: {.column}
-[Author Two]{.underline}  
+<u>Author Two</u>  
 [Affiliation Two]{.affiliation}
 :::
 ::::::
@@ -47,8 +47,9 @@ Here's a few things you can do:
 - Section slides are created with a level-1 heading.
 - Other slides are created with a level-2 heading.
 - …or with a horizontal rule (`---`).
-- Use the `.underline` class to [underline]{.underline} text.
+- Use `<u> ... </u>` to <u>underline</u> text.
 - Use `[]{.arrow-marker}` for an arrow bullet. []{.arrow-marker}
+- Don't forget to add two spaces at the end of line for a line break!
 
 ::: aside
 ▸ @example2026
