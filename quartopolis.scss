@@ -52,7 +52,8 @@ div:has(> p > img), p:has(> img) {
     width: 100%;
 }
 
-img {
+// in case an image is wrapped in a <p> and doesn't get the .r-stretch class
+.level2.slide > p > img:only-child:not([width]) {
     width: 100%;
 }
 
@@ -93,7 +94,7 @@ img {
         margin-top: auto;
     }
     & > :has(+ aside, + div > .tippy-box),
-    & > :last-child:not(aside, div > .tippy-box) {
+    & > :last-child:not(aside, div:has(> .tippy-box)) {
         margin-bottom: auto;
     }
 }
