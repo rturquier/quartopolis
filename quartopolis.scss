@@ -94,10 +94,12 @@ img {
     }
 
     // Center vertically with auto margins (no justify-self property...)
-    & > h2:first-of-type + *, :first-child:not(h2) {
+    & > h2:first-of-type + *,
+    & > :first-child:not(h2) {
         margin-top: auto;
     }
-    & :has(+ aside), :last-child:not(aside) {
+    & > :has(+ aside, + div > .tippy-box),
+    & > :last-child:not(aside, div > .tippy-box) {
         margin-bottom: auto;
     }
 }
