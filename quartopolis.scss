@@ -97,6 +97,14 @@ div:has(> p > img), p:has(> img) {
     & > :last-child:not(aside, div:has(> .tippy-box)) {
         margin-bottom: auto;
     }
+
+    // Fix for .r-stack
+    & > .r-stack {
+        min-height: 0;    // allow shrinking
+
+        & > p { height: 100%; min-height: 0; }
+        & img { max-width: 100%; max-height: 100%; }
+    }
 }
 
 // Title slide
