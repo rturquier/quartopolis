@@ -2,6 +2,8 @@
 
 This [Quarto](https://quarto.org/) [revealjs](https://revealjs.com/) presentation template is inspired by the [Metropolis LaTeX Beamer theme](https://github.com/matze/mtheme).
 
+Live demo: https://rturquier.github.io/quartopolis/presentation.html.
+
 ## Using the template
 
 Preview:
@@ -26,3 +28,4 @@ decktape generic presentation.html presentation.pdf
 - [Quarto Revealjs reference](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
 - [Reveal.js documentation](https://revealjs.com/)
 - [Metropolis LaTeX Beamer theme](https://github.com/matze/mtheme)
+- Also: the [Slidecrafting](https://slidecrafting-book.com/) tutorial book
