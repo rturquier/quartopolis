@@ -5,6 +5,7 @@ date-format: "D MMMM YYYY"
 format:
   revealjs:  # https://quarto.org/docs/reference/formats/presentations/revealjs.html
     theme: quartopolis.scss
+    width: 1244.44444444  # 16:9 ratio. Remove to restore default (3:2).
     slide-number: c
     incremental: true
     preview-links: auto
